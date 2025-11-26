@@ -1,0 +1,26 @@
+# Arquivos compilados
+bin/
+*.class
+
+# Scripts shell
+*.sh
+
+# Arquivos de texto (exceto README.md)
+*.txt
+!README.md
+
+# Outros arquivos markdown (exceto README.md)
+*.md
+!README.md
+
+# Arquivos do sistema
+.DS_Store
+*.swp
+*.swo
+*~
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
